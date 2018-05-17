@@ -76,8 +76,10 @@
   * Software:
     * Kaohi (Go) https://github.com/riboseinc/kaohi
 
-* Multi-config (pending name change)
-  * Site: pending
+* Nereon
+  * Site: https://www.nereon.com
+  * Spec:
+    * Nereon and Nerelog models: https://github.com/riboseinc/event-configuration-models 
   * Software:
     * go-multiconfig in Go https://github.com/riboseinc/go-multiconfig
     * libmulticonfig in C https://github.com/riboseinc/libmulticonfig
