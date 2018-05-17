@@ -41,8 +41,8 @@
     * Metanorma GB HTML Styling https://github.com/riboseinc/gbdoc-style
     * Metanorma AsciiRSD https://github.com/riboseinc/asciidoctor-rsd
     * Metanorma RSD HTML Styling https://github.com/riboseinc/rsd-style
-    * Metanorma AsciiCSAD https://github.com/riboseinc/asciidoctor-csadoc
-    * Metanorma CSADoc HTML Styling https://github.com/riboseinc/csa-style
+    * Metanorma AsciiCSAND https://github.com/riboseinc/asciidoctor-csand
+    * Metanorma CSAND HTML Styling https://github.com/riboseinc/csand-style
     * Metanorma HTML2Doc https://github.com/riboseinc/html2doc
     * ReverseAsciidoctor https://github.com/riboseinc/reverse_asciidoctor
     * MathML2AsciiMath https://github.com/riboseinc/mathml2asciimath
