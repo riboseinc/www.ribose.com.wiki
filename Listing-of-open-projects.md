@@ -43,6 +43,8 @@
     * Metanorma RSD HTML Styling https://github.com/riboseinc/rsd-style
     * Metanorma AsciiCSAND https://github.com/riboseinc/asciidoctor-csand
     * Metanorma CSAND HTML Styling https://github.com/riboseinc/csand-style
+    * Metanorma AsciiM3D https://github.com/riboseinc/asciidoctor-m3d
+    * Metanorma M3D HTML Styling https://github.com/riboseinc/m3d-style
     * Metanorma HTML2Doc https://github.com/riboseinc/html2doc
     * ReverseAsciidoctor https://github.com/riboseinc/reverse_asciidoctor
     * MathML2AsciiMath https://github.com/riboseinc/mathml2asciimath
